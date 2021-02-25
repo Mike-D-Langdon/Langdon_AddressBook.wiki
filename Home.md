@@ -1,6 +1,6 @@
 # Section A:  Description
 * ### A.1) State of System:  
-It works for the most part.  There is a problem with the file reading that started happening after I changed something, in which the first entry in the file is no longer read in.  It used to work, but now it doesn't.  I will put screen shots in the doc in Section D.  Besides that, everything else seems ok.  The search finds all values given a partial search term.  The add and remove methods work as they should.  The list method lists everything in alphabetical order by last name.
+It works for the most part.  There is a problem with the file reading that started happening after I changed something, in which the first entry in the file is no longer read in.  It used to work, but now it doesn't.  I will put screen shots in the doc in Section D.  The search finds all values given a partial search term, although it finds all items greater than or equal to the search term.  The add and remove methods work as they should.  The list method lists everything in alphabetical order by last name.  When searching for an entry not in the list, an error occurs.
 * ### A.2) List of Classes:  
 The three classes, besides the main class and the test classes, are AddressEntry, Menu, and AddressBook.  Menu is a static class and AddressEntry is just a collection of fields.  The only class with a data structure worth mentioning is AddressBook.  I used a TreeMap to store the AddressEntry objects because it has a quick find capability and stores keys in sorted order.  It is based on a red-black tree, which has a get/find order of O(log n).  In terms of space, it is O(n).
 # Section B:  
@@ -22,7 +22,7 @@ Immediately following D3 do a find that retrieves at least one entry.  Then a fi
 ### Commit History:  
 Screenshots and code tree:  See the doc linked in Section D.
 # Section F:  
-### Demonstrate Project:  YouTube link
+### Demonstrate Project:  YouTube link [YouTube demonstration](https://youtu.be/zv7ZoNpR_m4)
 
 
 
