@@ -9,7 +9,7 @@ The three classes, besides the main class and the test classes, are AddressEntry
 ### UML/Design:
 * ### UML Class Hierarchy Design:  [UML Diagram](https://lucid.app/documents/view/60faa489-1059-4027-83db-c8f5f9493328)
 # Section D:  
-### Working Screenshots:
+### Working Screenshots:  [Working Screenshots and Commit History doc](https://docs.google.com/document/d/e/2PACX-1vSNPcvKCXco5x---1cVgWfpIDA89MawwsWtYdTFdgpeuln-r3su5hj2_S4q-heY9A/pub)
 * ### D.1) Work Instance 1:  
 Read in entries from a database (using a file for now), followed by a listing.  Screenshots:
 * ### D.2) Work Instance 2:  
@@ -20,7 +20,7 @@ Immediately following D2 remove and entry and list.  Screenshots:
 Immediately following D3 do a find that retrieves at least one entry.  Then a find that retrieves none.  Screenshots:
 # Section E:  
 ### Commit History:  
-Screenshots and code tree:
+Screenshots and code tree:  See the doc linked in Section D.
 # Section F:  
 ### Demonstrate Project:  YouTube link
 
